@@ -4276,7 +4276,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
                 <a class="foot-tg" href="https://t.me/CMLiussss" target="_blank" rel="noopener noreferrer" aria-label="CM 技术交流群" title="CM 技术交流群">
                     <svg class="icon icon-fill" aria-hidden="true"><use href="#i-telegram"></use></svg>
                 </a>
-                <a class="foot-version" id="foot-version" href="https://github.com/CMToolbox/Warp.yaml" target="_blank" rel="noopener noreferrer" title="GitHub 项目地址（新窗口打开）">
+                <a class="foot-version" id="foot-version" href="https://github.com/CMToolbox/Warp.yaml" target="_blank" rel="noopener noreferrer" title="GitHub 项目地址">
                     <svg class="icon" aria-hidden="true"><use href="#i-version"></use></svg>
                     <span class="foot-version-text" id="foot-version-text">v1.0.0</span>
                 </a>
